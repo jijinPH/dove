@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pigeon AIR</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 16px 24px;font-family:"Segoe UI",system-ui,sans-serif;color:#1b3a57;text-align:center;background:linear-gradient(160deg,#f7fbff,#dbeafc)}
+.logo{height:80px;display:flex;justify-content:center;align-items:center}
+h1{margin:6px 0 4px;font-size:40px;font-weight:700;letter-spacing:-.5px}
+.tag{margin:0 0 30px;color:#5c7390;font-size:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:660px;margin:0 auto}
+.card{padding:26px 22px 20px;border-radius:22px;background:rgba(255,255,255,.72);border:1px solid #fff;box-shadow:0 10px 30px rgba(43,85,148,.12);backdrop-filter:blur(14px)}
+.card .ico{height:40px;display:flex;justify-content:center;align-items:center}
+.card h2{margin:12px 0 4px;font-size:22px}
+.card p{margin:0 0 18px;color:#5c7390;font-size:14px}
+.btn{display:block;padding:12px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#2aa6f0,#0b67d6);box-shadow:0 6px 16px rgba(11,103,214,.28)}
+.btn.off{background:#e2eaf4;color:#5c7390;box-shadow:none;pointer-events:none}
+.foot{margin-top:28px;font-size:13px;color:#6b819c;line-height:1.7}
+.alt{margin-top:10px;font-size:13px}.alt a{color:#0b67d6}
+.hint{margin-top:18px;font-size:13px;color:#4c6583}
+.hint a{color:#0b67d6}
+@media (max-width:520px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+</style></head>
+<body>
+<div class="logo"><svg viewBox="0 0 200 140" width="150" height="105" aria-hidden="true">
+
+<g stroke="#8aa9cc" stroke-width="1.3" stroke-linejoin="round" fill="url(#w)">
+<path class="far" d="M105 72C92 48 100 20 132 4C131 17 143 18 135 29C147 31 143 43 134 45C145 52 134 66 118 76Z" opacity=".85"/>
+<path class="tail" d="M68 76C45 70 28 60 8 62Q22 72 14 76Q26 80 10 92Q26 90 18 104C38 100 54 94 70 90Z"/>
+<path d="M58 80C76 56 118 68 138 58C144 40 168 38 174 55C178 68 168 74 165 80C156 108 126 118 100 112C80 108 64 96 58 80Z"/>
+<path class="near" d="M122 80C90 72 62 50 52 14C68 24 72 16 78 30C86 20 92 30 92 40C104 32 104 46 104 52C118 48 130 66 122 80Z"/>
+<path d="M173 55Q184 56 188 62Q180 65 172 64Z" fill="#f7a93b" stroke="#d9861c"/>
+</g>
+
+
+<g class="eyes"><circle cx="163" cy="54" r="3.6" fill="#1c2f4a"/><circle cx="164.3" cy="52.7" r="1.2" fill="#fff"/></g>
+<ellipse cx="160" cy="65" rx="5" ry="3" fill="#ffb3c1" opacity=".7"/>
+<g stroke="#8a6d3b" stroke-width="1.5" transform="rotate(8 190 72)"><rect x="177" y="60" width="32" height="22" rx="2" fill="#fff3c4"/><path d="M177 61L193 73L209 61" fill="none"/><circle cx="193" cy="73" r="3.5" fill="#e0474c" stroke="none"/></g></svg></div>
+<h1>Pigeon AIR</h1>
+<p class="tag">Little letters. Closer connections.</p>
+
+<div class="grid">
+  <div class="card">
+    <div class="ico"><svg viewBox="0 0 24 24" width="34" height="34"><path fill="#0078d4" d="M2 4.5 10.5 3.3v8.2H2zM11.5 3.1 22 1.7v9.8H11.5zM2 12.5h8.5v8.2L2 19.5zM11.5 12.5H22v9.8l-10.5-1.4z"/></svg></div>
+    <h2>Windows</h2>
+    <p>Windows 10 / 11</p>
+    <a class="btn" id="win" href="Dove-Setup.exe">Download</a>
+  </div>
+  <div class="card">
+    <div class="ico"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="#1b3a57" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.8-4.3zM14 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg></div>
+    <h2>macOS</h2>
+    <p>MacBook &amp; iMac</p>
+    <a class="btn" href="Dove-Mac-Apple-Silicon.dmg">Download</a>
+    <div class="alt"><a href="Dove-Mac-Intel.dmg">Intel Mac version</a></div>
+  </div>
+  <div class="card">
+    <div class="ico"><svg viewBox="0 0 24 24" width="34" height="34"><path fill="#3ddc84" d="M6 18c0 .6.4 1 1 1h1v3c0 .8.7 1.5 1.5 1.5S11 22.8 11 22v-3h2v3c0 .8.7 1.5 1.5 1.5S16 22.8 16 22v-3h1c.6 0 1-.4 1-1V8H6zM3.5 8C2.7 8 2 8.7 2 9.5v6c0 .8.7 1.5 1.5 1.5S5 16.3 5 15.5v-6C5 8.7 4.3 8 3.5 8zM20.5 8c-.8 0-1.5.7-1.5 1.5v6c0 .8.7 1.5 1.5 1.5s1.5-.7 1.5-1.5v-6c0-.8-.7-1.5-1.5-1.5zM15.5 2.2l1.1-2c.1-.1 0-.3-.1-.3-.2 0-.3 0-.3.1L15 2c-.9-.4-1.9-.6-3-.6s-2.1.2-3 .6L8 .1c0-.1-.2-.1-.3 0-.1.1-.1.3 0 .3l1.1 2C7 3.5 6 5.2 6 7h12c0-1.8-1-3.5-2.5-4.8zM9 5.5c-.3 0-.5-.2-.5-.5s.2-.5.5-.5.5.2.5.5-.2.5-.5.5zm6 0c-.3 0-.5-.2-.5-.5s.2-.5.5-.5.5.2.5.5-.2.5-.5.5z"/></svg></div>
+    <h2>Android</h2>
+    <p>Android devices</p>
+    <a class="btn" href="Dove.apk">Download</a>
+  </div>
+  <div class="card">
+    <div class="ico"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="#1b3a57" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.8-4.3zM14 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg></div>
+    <h2>iOS</h2>
+    <p>iPhone &amp; iPad</p>
+    <span class="btn off">Coming Soon</span>
+  </div>
+</div>
+
+<div class="foot">Local Wi-Fi messaging · Windows 4.12 preview<br>Unsigned installer · Installation issue under investigation</div>
+<script>
+// Links are relative, so the files work wherever this folder is hosted.
+// On GitHub Pages they come from the latest release instead.
+const host = location.hostname, repo = location.pathname.split('/').filter(Boolean)[0] || host.split('.')[0] + '.github.io';
+if (host.endsWith('.github.io')) {
+  document.querySelectorAll('a.btn, .alt a').forEach(a => a.href = `https://github.com/${host.split('.')[0]}/${repo}/releases/latest/download/${a.getAttribute('href')}`);
+}
+</script>
+</body></html>
